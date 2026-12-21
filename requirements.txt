@@ -1,0 +1,35 @@
+# 헬스케어 데이터 분석 수업에서 쓰는 도구 목록
+# 설치: python -m pip install -r requirements.txt  (가상환경을 켠 뒤)
+# Python 3.12 기준으로 설치를 확인했습니다.
+
+# ── 기본: 표, 배열, 그래프
+numpy>=2.0
+pandas>=2.2,<3.0          # 수업 화면과 결과를 같게 하려고 2.x로 맞춤
+matplotlib>=3.9
+seaborn>=0.13
+
+# ── VS Code에서 노트북 실행
+ipykernel>=6.29
+
+# ── 파일 읽고 쓰기
+openpyxl>=3.1             # 엑셀(.xlsx)
+pyarrow>=15.0             # 큰 파일(parquet)
+
+# ── 통계와 머신러닝
+scipy>=1.13
+statsmodels>=0.14         # 회귀, 검정
+scikit-learn>=1.5
+pingouin>=0.5             # 쉬운 통계 검정
+
+# ── 의료 데이터
+lifelines>=0.29           # 생존분석
+pydicom>=2.4              # 의료영상 DICOM
+nibabel>=5.2              # 뇌 영상 NIfTI
+missingno>=0.5            # 결측값 그림
+
+# ── 수집과 편의
+requests>=2.32            # API 요청
+beautifulsoup4>=4.12      # 웹 페이지 읽기
+lxml>=5.0
+plotly>=5.20              # 움직이는 그래프
+tqdm>=4.66                # 진행 막대

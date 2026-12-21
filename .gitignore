@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ── 수업용으로 더함
+.DS_Store
+Thumbs.db
+my_key.txt
+outputs/
+.vscode/
