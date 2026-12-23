@@ -1,7 +1,7 @@
 # 스마트워치 팀 리포트 (소스트리 팀 실습)
 
-네 사람이 파일 하나씩 맡아 함수를 완성하고, Pull Request로 main에 합칩니다.
-마지막에 `report.py` 를 실행해 `완성 4 / 4` 가 나오면 성공입니다.
+네 사람이 파일 하나씩 맡아 추가 분석 코드를 붙여 넣고, Pull Request로 main에 합칩니다.
+마지막에 `report.py` 를 실행해 `완성 8 / 8` 이 나오면 성공입니다. (기본 분석 4개는 이미 완성되어 있고, 추가 분석 4개를 각자 붙여 넣습니다)
 
 ## 📋 표 먼저 보기: data/watch.csv
 
@@ -19,9 +19,9 @@
 
 | 파일 | 담당 | 할 일 |
 |---|---|---|
-| analysis/steps.py | 팀원 A | 걸음수 요약 |
-| analysis/sleep.py | 팀원 B | 수면 요약 |
-| analysis/heart.py | 팀원 C | 심박 요약 |
-| analysis/calorie.py | 팀장 | 활동칼로리 요약 |
+| analysis/steps.py | 팀원 A | 걸음수 요약 + 요일별 걸음 |
+| analysis/sleep.py | 팀원 B | 수면 요약 + 수면 구간 |
+| analysis/heart.py | 팀원 C | 심박 요약 + 연령대별 심박 |
+| analysis/calorie.py | 팀장 | 활동칼로리 요약 + 1,000걸음당 칼로리 |
 | report.py | 팀장 (처음 한 번) | 네 함수를 모아 출력 |
 | team_rules.md | 모두 | 팀 약속, 충돌 연습 |
