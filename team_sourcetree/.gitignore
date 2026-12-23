@@ -1,0 +1,8 @@
+# 가상환경과 캐시
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# 결과물과 비밀
+outputs/
+.env
+.DS_Store
