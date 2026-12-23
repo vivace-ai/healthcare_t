@@ -3,10 +3,10 @@
 # 이 파일은 팀장이 처음에 한 번 올리고, 그다음에는 아무도 고치지 않습니다.
 import pandas as pd
 
-from analysis.steps import steps_summary
-from analysis.sleep import sleep_summary
-from analysis.heart import heart_summary
-from analysis.calorie import calorie_summary
+from analysis.steps import steps_summary, steps_extra
+from analysis.sleep import sleep_summary, sleep_extra
+from analysis.heart import heart_summary, heart_extra
+from analysis.calorie import calorie_summary, calorie_extra
 
 # 스마트워치 기록을 불러온다 (40명 × 30일 = 1,200줄)
 df = pd.read_csv("data/watch.csv")
@@ -16,6 +16,10 @@ parts = [
     ("수면", sleep_summary),
     ("심박", heart_summary),
     ("활동칼로리", calorie_summary),
+    ("추가: 요일별 걸음", steps_extra),
+    ("추가: 수면 구간", sleep_extra),
+    ("추가: 연령대별 심박", heart_extra),
+    ("추가: 1,000걸음당 칼로리", calorie_extra),
 ]
 
 print("=== 스마트워치 팀 리포트 ===")
