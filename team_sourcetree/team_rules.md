@@ -10,7 +10,7 @@
 
 | 이름 | 맡은 파일 | 갈래 이름 |
 |---|---|---|
-| (팀장) | parts/calorie.py | feature/이름-calorie |
-| (팀원 A) | parts/steps.py | feature/이름-steps |
-| (팀원 B) | parts/sleep.py | feature/이름-sleep |
-| (팀원 C) | parts/heart.py | feature/이름-heart |
+| (팀장) | analysis/calorie.py | feature/이름-calorie |
+| (팀원 A) | analysis/steps.py | feature/이름-steps |
+| (팀원 B) | analysis/sleep.py | feature/이름-sleep |
+| (팀원 C) | analysis/heart.py | feature/이름-heart |

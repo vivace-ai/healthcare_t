@@ -19,9 +19,9 @@
 
 | 파일 | 담당 | 할 일 |
 |---|---|---|
-| parts/steps.py | 팀원 A | 걸음수 요약 |
-| parts/sleep.py | 팀원 B | 수면 요약 |
-| parts/heart.py | 팀원 C | 심박 요약 |
-| parts/calorie.py | 팀장 | 활동칼로리 요약 |
+| analysis/steps.py | 팀원 A | 걸음수 요약 |
+| analysis/sleep.py | 팀원 B | 수면 요약 |
+| analysis/heart.py | 팀원 C | 심박 요약 |
+| analysis/calorie.py | 팀장 | 활동칼로리 요약 |
 | report.py | 팀장 (처음 한 번) | 네 함수를 모아 출력 |
 | team_rules.md | 모두 | 팀 약속, 충돌 연습 |

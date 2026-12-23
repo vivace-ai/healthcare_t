@@ -3,10 +3,10 @@
 # 이 파일은 팀장이 처음에 한 번 올리고, 그다음에는 아무도 고치지 않습니다.
 import pandas as pd
 
-from parts.steps import steps_summary
-from parts.sleep import sleep_summary
-from parts.heart import heart_summary
-from parts.calorie import calorie_summary
+from analysis.steps import steps_summary
+from analysis.sleep import sleep_summary
+from analysis.heart import heart_summary
+from analysis.calorie import calorie_summary
 
 # 스마트워치 기록을 불러온다 (40명 × 30일 = 1,200줄)
 df = pd.read_csv("data/watch.csv")
