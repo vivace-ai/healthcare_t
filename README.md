@@ -61,4 +61,4 @@ git pull
 - 4일차까지의 자료 대부분은 수업용으로 만든 가상 자료입니다.
 - `titanic.csv`: [seaborn-data](https://github.com/mwaskom/seaborn-data)(BSD 라이선스)에서 열 일부를 골라 썼습니다.
 - `1228_diabetes_eda/data/raw_*_2024.csv`: 국민건강보험공단, 「건강검진통계」, 2024, [KOSIS 국가통계포털](https://kosis.kr/common/meta_onedepth.jsp?vwcd=MT_OTITLE&listid=350)
-- `1228_diabetes_eda/data/diabetes.csv`: [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) (원자료 미국 국립당뇨병·소화기·신장질환연구소 NIDDK)
+- `1228_diabetes_eda/data/diabetes.csv`: [Pima Indians Diabetes Database](https://www.openml.org/search?type=data&id=37) (원자료 미국 국립당뇨병·소화기·신장질환연구소 NIDDK)
