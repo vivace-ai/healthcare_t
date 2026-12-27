@@ -21,17 +21,17 @@
 **Windows** (PowerShell)
 
 ```powershell
-cd C:\                                                         # C 드라이브로 간다
-git clone https://github.com/vivace-ai/healthcare.git          # C:\healthcare 가 생긴다
-git clone https://github.com/vivace-ai/healthcare_t.git        # C:\healthcare_t 가 생긴다
+cd C:/
+git clone https://github.com/vivace-ai/healthcare.git
+git clone https://github.com/vivace-ai/healthcare_t.git
 ```
 
 **macOS** (터미널)
 
 ```bash
-cd ~                                                           # 내 사용자 폴더로 간다
-git clone https://github.com/vivace-ai/healthcare.git          # ~/healthcare 가 생긴다
-git clone https://github.com/vivace-ai/healthcare_t.git        # ~/healthcare_t 가 생긴다
+cd ~
+git clone https://github.com/vivace-ai/healthcare.git
+git clone https://github.com/vivace-ai/healthcare_t.git
 ```
 
 가상환경 만들기와 도구 설치는 수업용 노션 페이지 「헬스케어 데이터 분석 실습」을 따라 합니다.
@@ -41,15 +41,19 @@ git clone https://github.com/vivace-ai/healthcare_t.git        # ~/healthcare_t 
 **Windows** (PowerShell)
 
 ```powershell
-cd C:\healthcare; git pull                                     # 새 날짜 폴더를 받는다
-cd C:\healthcare_t; git pull                                   # 완성본도 받는다
+cd C:/healthcare
+git pull
+cd C:/healthcare_t
+git pull
 ```
 
 **macOS** (터미널)
 
 ```bash
-cd ~/healthcare && git pull                                    # 새 날짜 폴더를 받는다
-cd ~/healthcare_t && git pull                                  # 완성본도 받는다
+cd ~/healthcare
+git pull
+cd ~/healthcare_t
+git pull
 ```
 
 ## 자료 출처
