@@ -9,6 +9,10 @@
 | 3일차 (12월 23일) | `1223_numpy` | 복습, 넘파이 배열, 고르기, 축, 브로드캐스팅, 판다스와 넘파이, 종합실습 |
 | 4일차 (12월 24일) | `1224_clean_chart` | 결측치, 이상치, 선·막대·산점도 다듬기, 한 장으로 모으기, seaborn |
 | 5일차 (12월 28일) | `1228_diabetes_eda` | EDA를 하는 이유, 공공데이터 받기, 그래프 읽는 법, 비율 비교, 구간, 히트맵, 종합실습(피마 당뇨병) |
+| 6일차 (12월 29일) | `1229_public_json` | 공공데이터 잘 쓰는 법, JSON 문법, JSON 읽기와 json_normalize, 오픈API, CSV와 JSON 견주기 |
+| 7일차 (12월 30일) | `1230_eda_rehearsal` | 연도별 공공데이터 9개로 EDA 보고서 한 장 만들기 |
+| 8일차 (12월 31일) | `1231_sqlite_toy` | SQLite 맛보기, 토이 프로젝트 기획 (설명 그림) |
+| DB 1일차 (1월 5일) | `0105_db_basics` | 데이터베이스란, 관계형 DB, 첫 SQL, AI에게 표 설계 맡기기, 혈압 건강 수첩 프로그램 |
 
 | 폴더 | 내용 |
 | --- | --- |
@@ -62,3 +66,5 @@ git pull
 - `titanic.csv`: [seaborn-data](https://github.com/mwaskom/seaborn-data)(BSD 라이선스)에서 열 일부를 골라 썼습니다.
 - `1228_diabetes_eda/data/raw_*_2024.csv`: 국민건강보험공단, 「건강검진통계」, 2024, [KOSIS 국가통계포털](https://kosis.kr/common/meta_onedepth.jsp?vwcd=MT_OTITLE&listid=350)
 - `1228_diabetes_eda/data/diabetes.csv`: [Pima Indians Diabetes Database](https://www.openml.org/search?type=data&id=37) (원자료 미국 국립당뇨병·소화기·신장질환연구소 NIDDK)
+- `1229_public_json`, `1230_eda_rehearsal`의 검진 자료: 국민건강보험공단, 「일반건강검진 대상 및 수검인원 현황」, [공공데이터포털](https://www.data.go.kr/data/15072697/fileData.do)
+- `1229_public_json/data/eyak_p1.json`: 식품의약품안전처, 「의약품개요정보(e약은요)」 오픈API 응답 1쪽, [공공데이터포털](https://www.data.go.kr/data/15075057/openapi.do)

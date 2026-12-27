@@ -228,3 +228,7 @@ Thumbs.db
 my_key.txt
 outputs/
 .vscode/
+
+# 수업 중에 만드는 DB 파일과 연습 파일
+*.db
+0105_db_basics/patients.csv
