@@ -3,6 +3,24 @@
 네 사람이 파일 하나씩 맡아 추가 분석 코드를 붙여 넣고, Pull Request로 main에 합칩니다.
 마지막에 `report.py` 를 실행해 `완성 8 / 8` 이 나오면 성공입니다. (기본 분석 4개는 이미 완성되어 있고, 추가 분석 4개를 각자 붙여 넣습니다)
 
+> 실행하기 전에 수업용 가상환경을 먼저 켭니다. 터미널 줄 맨 앞에 `(.venv)` 가 보이면 켜진 것입니다. `No module named 'pandas'` 오류가 나면 가상환경이 꺼져 있는지부터 확인합니다.
+
+`report.py` 가 있는 폴더에서 터미널을 열고 실행합니다.
+
+**Windows** (PowerShell)
+
+```powershell
+C:\healthcare\.venv\Scripts\Activate.ps1     # 가상환경을 켠다
+python report.py                             # 팀 리포트를 출력한다
+```
+
+**macOS** (터미널)
+
+```bash
+source ~/healthcare/.venv/bin/activate       # 가상환경을 켠다
+python3 report.py                            # 팀 리포트를 출력한다
+```
+
 ## 📋 표 먼저 보기: data/watch.csv
 
 | 열 | 뜻 | 예 |
