@@ -39,5 +39,3 @@ git pull
 ```
 
 받은 뒤 `C:\healthcare\db_design_shop\sql`(맥은 `~/healthcare/db_design_shop/sql`)에 파일 10개가 있으면 됩니다.
-
-<sub>원본: [sinaboro/shopping-mall-erd](https://github.com/sinaboro/shopping-mall-erd)</sub>
