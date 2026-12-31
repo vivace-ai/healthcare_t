@@ -4,6 +4,7 @@
 
 - 교안: `shop_db_design.pdf` (교안 안의 GitHub 주소 대신 이 폴더를 씁니다)
 - 실습 SQL: `sql/` 폴더 (교안 9쪽 폴더 그림의 `sql/`과 같습니다)
+- 교안 그림: `images/` 폴더 (노션 수업 페이지에서 불러 씁니다)
 - 실습 준비(MySQL·Workbench 설치, ERDCloud 로그인): 노션 「DB 실습 준비」 페이지
 
 ## sql 폴더

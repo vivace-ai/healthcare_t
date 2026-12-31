@@ -12,7 +12,7 @@
 | 6일차 (12월 29일) | `1229_public_json` | 공공데이터 잘 쓰는 법, JSON 문법, JSON 읽기와 json_normalize, 오픈API, CSV와 JSON 견주기 |
 | 7일차 (12월 30일) | `1230_eda_rehearsal` | 1교시 머신러닝 보충(결정 트리·중앙값 채우기·랜덤 포레스트), 연도별 공공데이터 9개로 EDA 보고서 한 장 만들기 |
 | 8일차 (1월 4일) | `0104_db_basics` | 데이터베이스란, 파이썬 sqlite3로 넣기·꺼내기·고치기·지우기, 관계형 DB, SQLite Online, 혈압 건강 수첩 프로그램 |
-| 9~10일차 (1월 5~6일) | `db_design_shop` | 쇼핑몰로 배우는 DB 설계 (MySQL·Workbench·ERDCloud) |
+| 9일차 (1월 5일) | `0105_db_design` | 쇼핑몰 DB 설계 ①: 요구사항과 ERD 읽기, ERDCloud 첫 그림 (교안은 `db_design_shop`) |
 | 10~12일차 (1월 6~8일) | `0106_toy_project` | 파이썬 토이 프로젝트 기획과 발표 (설명 그림) |
 
 | 폴더 | 내용 |
