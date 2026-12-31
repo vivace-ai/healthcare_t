@@ -232,3 +232,6 @@ outputs/
 # 수업 중에 만드는 DB 파일과 연습 파일
 *.db
 0105_db_basics/patients.csv
+
+# 수업 중 노트북이 만드는 모델 파일
+0113_ml_service/model/

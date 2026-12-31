@@ -19,6 +19,8 @@
 | 13일차 (1월 11일) 오후 | `0111_fastapi_shop` | 쇼핑몰 상품 API: REST, 상태 코드, FastAPI로 GET·POST 만들기 |
 | 14일차 (1월 12일) 오전 | `0112_db_normal` | 쇼핑몰 DB 설계 ④: 정규화, MySQL로 JOIN·GROUP BY 맛보기 |
 | 14일차 (1월 12일) 오후 | `0112_fastapi_sqlite` | 상품 API를 SQLite와 연결: SELECT·INSERT·DELETE, commit |
+| 15일차 (1월 13일) 오전 | `0113_db_physical` | 쇼핑몰 DB 설계 ⑤: 자료형, 제약조건, 반정규화·인덱스, ERDCloud 완성본 |
+| 15일차 (1월 13일) 오후 | `0113_ml_service` | 머신러닝 맛보기 2: 혈압 예측(회귀) 모델을 만들어 API로 내보내기 |
 
 | 폴더 | 내용 |
 | --- | --- |
