@@ -1,4 +1,4 @@
--- 03_sqlite_online.sql — SQLite Online(https://sqliteonline.com/)에 붙여 넣어 실행하는 SQL
+-- 04_sqlite_online.sql — SQLite Online(https://sqliteonline.com/)에 붙여 넣어 실행하는 SQL
 -- ① 표 만들기 (DDL)
 CREATE TABLE 환자 (
     환자번호 TEXT PRIMARY KEY,   -- 기본키: 겹치지 않는 번호

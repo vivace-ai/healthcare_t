@@ -1,4 +1,4 @@
--- 04_ai_answer.sql — 4교시 프롬프트로 받은 답의 예 (SQLite)
+-- extra_ai_answer.sql — 「AI에게 표 설계 맡기기」 프롬프트로 받은 답의 예 (SQLite)
 CREATE TABLE 혈압기록 (
     기록번호 INTEGER PRIMARY KEY AUTOINCREMENT,  -- 기록마다 자동으로 붙는 번호
     날짜     TEXT NOT NULL,                      -- '2027-01-05' 모양의 글자
