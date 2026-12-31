@@ -1,0 +1,19 @@
+{
+  "name": "헬스케어 모니터링",
+  "dataColors": ["#0F766E", "#D9822B", "#1F3A5F", "#A9E5E0", "#9AA4B0", "#5B8DB8", "#C05A5A", "#7A9E7E"],
+  "background": "#FFFFFF",
+  "foreground": "#1F3A5F",
+  "tableAccent": "#0F766E",
+  "good": "#0F766E",
+  "neutral": "#9AA4B0",
+  "bad": "#D9822B",
+  "maximum": "#0F766E",
+  "center": "#F4F6F9",
+  "minimum": "#D9822B",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F3A5F" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#1F3A5F" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1F3A5F" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5A6675" }
+  }
+}
