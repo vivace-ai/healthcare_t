@@ -1,5 +1,4 @@
 -- 쇼핑몰 스키마 (MySQL 8.0.16 이상)
--- tools/build.py 가 생성한 파일
 
 CREATE DATABASE IF NOT EXISTS shop DEFAULT CHARACTER SET utf8mb4;
 USE shop;

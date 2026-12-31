@@ -1,5 +1,4 @@
 -- ERDCloud [가져오기] 용 DDL: CHECK와 추가 인덱스를 뺀 간단한 버전
--- tools/build.py 가 생성한 파일
 
 CREATE TABLE member (
   member_id      BIGINT       NOT NULL AUTO_INCREMENT COMMENT '회원번호',
