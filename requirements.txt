@@ -33,3 +33,6 @@ beautifulsoup4>=4.12      # 웹 페이지 읽기
 lxml>=5.0
 plotly>=5.20              # 움직이는 그래프
 tqdm>=4.66                # 진행 막대
+
+# ── 웹 API (1월 11일부터)
+fastapi[standard]>=0.115  # FastAPI와 서버 실행 도구 uvicorn을 함께 설치
