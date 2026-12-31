@@ -17,6 +17,8 @@
 | 10~12일차 (1월 6~8일) | `0106_toy_project` | 파이썬 토이 프로젝트 기획과 발표 |
 | 13일차 (1월 11일) 오전 | `0111_db_logical` | 쇼핑몰 DB 설계 ③: 기본키 정하기, M:N 풀기, 식별·비식별 관계 |
 | 13일차 (1월 11일) 오후 | `0111_fastapi_shop` | 쇼핑몰 상품 API: REST, 상태 코드, FastAPI로 GET·POST 만들기 |
+| 14일차 (1월 12일) 오전 | `0112_db_normal` | 쇼핑몰 DB 설계 ④: 정규화, MySQL로 JOIN·GROUP BY 맛보기 |
+| 14일차 (1월 12일) 오후 | `0112_fastapi_sqlite` | 상품 API를 SQLite와 연결: SELECT·INSERT·DELETE, commit |
 
 | 폴더 | 내용 |
 | --- | --- |
