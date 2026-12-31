@@ -4,6 +4,7 @@
 
 | 파일 | 쓰는 때 | 내용 |
 |---|---|---|
+| `guide.md` | 수업 전체 | 오늘 수업 안내: 교시별 이론 요약, 그림, 실습 방법 |
 | `sql/01_mysql_first.sql` | 2교시 | 어제 SQLite로 만든 환자 표를 MySQL Workbench에서 다시 만들기 |
 | `practice.md` | 4·6·7교시 | 질문 만들기, 관계 읽기, ERDCloud로 그리기, 확인 문제 |
 | `practice_answers.md` | 강사용 | 실습지 풀이 |
