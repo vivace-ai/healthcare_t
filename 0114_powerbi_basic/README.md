@@ -7,6 +7,7 @@
 | `guide.md` | 교시별 진행: 설치, 파워 쿼리, 모델링, DAX, 시각화, 날짜 테이블, AI 포트폴리오 |
 | `prompts.md` | Power BI 작업을 AI에게 맡길 때 쓰는 프롬프트 완성본 (P0~P6) |
 | `practice.md` | 교시마다 푸는 실습지 |
+| `practice_answers.md` | 실습지 풀이와 자주 나오는 질문 |
 | `data/방문_2025.csv` | 2025년 외래 예약 27,711건 |
 | `data/환자.csv` | 환자 6,000명 |
 | `data/진료과.csv` | 진료과 12개 |
