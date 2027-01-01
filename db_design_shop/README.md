@@ -20,6 +20,7 @@
 | `06_key_experiment.sql` | 이메일 기본키와 회원번호 기본키 비교 | 7-8 |
 | `07_option_answer.sql` | 상품 옵션 예시 답안 | 8-2 |
 | `08_library_answer.sql` | 작은 도서관 예시 답안 | 8-1 |
+| `09_integrity_break.sql` | 점검 쿼리가 어긋난 데이터를 잡아내는지 확인 (일부러 깨뜨렸다 되돌린다) | 7-4 보충 |
 | `erdcloud_import.sql` | ERDCloud 가져오기용 | 6-6 |
 
 ## 받는 곳
@@ -38,4 +39,4 @@ cd ~/healthcare
 git pull
 ```
 
-받은 뒤 `C:\healthcare\db_design_shop\sql`(맥은 `~/healthcare/db_design_shop/sql`)에 파일 10개가 있으면 됩니다.
+받은 뒤 `C:\healthcare\db_design_shop\sql`(맥은 `~/healthcare/db_design_shop/sql`)에 파일 11개가 있으면 됩니다.
