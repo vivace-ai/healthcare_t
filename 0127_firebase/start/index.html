@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>우리 반 수면 시간 모으기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>우리 반 수면 시간 모으기</h1>
+    <p>숫자 하나와 한 줄을 남기면 저장됩니다. 모인 값은 아래에 바로 보입니다.</p>
+  </header>
+
+
+  <!-- 연습용이라는 것을 화면에도 적어 둔다.
+       무엇을 모으는지 알리는 것은 실제 서비스의 기본이고,
+       연습이라면 연습이라고 적는 것이 그 기본을 지키는 방식이다 -->
+  <section class="notice">
+    <p>
+      <strong>연습용입니다.</strong>
+      실제 값이 아니어도 됩니다. 이름이나 알아볼 수 있는 내용은 넣지 마세요.
+      이 페이지는 공개된 주소에 올라가 있고 입력한 내용은 누구나 볼 수 있습니다.
+    </p>
+  </section>
+
+
+  <!-- ========== 입력 ==========
+       id 를 잘 봐 둔다. app.js 에서 이 이름으로 찾는다.
+         #hours        수면 시간 입력칸
+         #memo         한 줄 메모
+         #save-button  저장 버튼
+         #status       저장 결과를 알려 줄 자리            -->
+  <section class="card">
+    <h2>내 수면 시간 남기기</h2>
+
+    <p>
+      <label>몇 시간 잤나요
+        <input type="number" id="hours" step="0.5" min="0" max="24" value="7">
+      </label>
+    </p>
+    <p>
+      <label>한 줄 (선택)
+        <input type="text" id="memo" maxlength="100" placeholder="예: 평소보다 잘 잤다">
+      </label>
+    </p>
+    <p>
+      <button id="save-button">저장</button>
+      <span id="status"></span>
+    </p>
+  </section>
+
+
+  <!-- ========== 모인 결과 ========== -->
+  <section class="card">
+    <h2>모인 결과</h2>
+    <p id="summary">불러오는 중…</p>
+
+    <canvas id="sleep-chart"></canvas>
+
+    <table>
+      <thead>
+        <tr>
+          <th>수면 시간</th>
+          <th>한 줄</th>
+        </tr>
+      </thead>
+      <tbody id="list-body">
+        <!-- app.js 가 여기에 행을 넣는다 -->
+      </tbody>
+    </table>
+  </section>
+
+
+  <footer>
+    <p>2027년 1월</p>
+  </footer>
+
+
+  <!-- 차트 라이브러리. 어제와 같이 버전을 4 번대로 묶어 둔다 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+
+  <!-- 오늘은 type="module" 이다.
+       파이어베이스를 import 로 불러오려면 이 표시가 있어야 한다.
+       그리고 module 은 파일에서 바로 열면(file://) 아예 실행되지 않는다.
+       반드시 python -m http.server 로 띄워서 연다 -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

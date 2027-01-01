@@ -1,0 +1,149 @@
+/* ===========================================================
+   style.css - 어제 것에 오늘 필요한 것만 더했다 (안내 상자, 글 입력칸).
+   =========================================================== */
+
+body {
+  font-family: "Malgun Gothic", "맑은 고딕", sans-serif;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+h1 {
+  font-size: 28px;
+  color: #1a5490;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #f2f6fa;
+}
+
+a {
+  color: #1a5490;
+}
+
+footer {
+  margin-top: 32px;
+  font-size: 13px;
+  color: #888;
+}
+
+
+/* ===========================================================
+   오늘 더한 것
+   =========================================================== */
+
+/* 입력칸과 버튼. 기본 모양은 작고 눌러지는지 알기 어렵다 */
+input[type="number"] {
+  width: 80px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+label {
+  margin-right: 12px;
+}
+
+button {
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: #1a5490;
+  color: #fff;
+  cursor: pointer;   /* 마우스를 올리면 손가락 모양이 된다 */
+}
+
+button:hover {
+  background: #14406f;
+}
+
+/* 계산 결과를 크게 */
+#bmi-result {
+  font-size: 22px;
+  color: #1a5490;
+}
+
+/* 차트가 들어갈 도화지. 높이를 정하지 않으면 끝없이 늘어난다 */
+#rate-chart {
+  max-height: 320px;
+}
+
+/* 자료 출처는 작고 연하게 */
+.source {
+  font-size: 11px;
+  color: #999;
+}
+
+.source a {
+  color: #999;
+}
+
+
+/* ===========================================================
+   오늘 더한 것
+   =========================================================== */
+
+/* 연습용이라는 안내 상자. 눈에 띄되 본문을 가리지 않게 */
+.notice {
+  background: #fff8e6;
+  border: 1px solid #f0d99b;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+/* 한 줄 메모는 숫자 칸보다 넓어야 한다 */
+input[type="text"] {
+  width: 260px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* 저장 결과 문구 */
+#status {
+  margin-left: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* 모인 결과 요약 */
+#summary {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1a5490;
+}
+
+#sleep-chart {
+  max-height: 260px;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,61 @@
+// 3교시에 쓸 보안 규칙 (강사용 - 콘솔에 붙여 넣고 '게시'를 누른다)
+//
+// 읽기는 누구나, 새로 쓰기는 조건을 만족할 때만, 고치기와 지우기는 아무도 못 한다.
+// 마지막 블록이 "적지 않은 곳은 전부 막는다" 이다.
+// 구글 보안 점검표도 기본을 전부 거부로 두고 필요한 것만 열라고 권한다.
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /sleep/{docId} {
+
+      // 누구나 읽을 수 있다
+      allow read: if true;
+
+      // 누구나 새로 쓸 수 있다. 단 아래를 모두 만족할 때만.
+      //   is number        → 자료형 (MySQL 의 INT, DECIMAL)
+      //   > 0 && < 24      → 범위 (MySQL 의 CHECK)
+      //   size() <= 100    → 글자 수 (MySQL 의 VARCHAR(100))
+      allow create: if request.resource.data.hours is number
+                    && request.resource.data.hours > 0
+                    && request.resource.data.hours < 24
+                    && request.resource.data.memo is string
+                    && request.resource.data.memo.size() <= 100;
+
+      // 고치기와 지우기는 막는다 (MySQL 의 권한에 해당)
+      allow update, delete: if false;
+    }
+
+    // 위에 적지 않은 나머지는 전부 막는다
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
+// ---------------------------------------------------------------
+// 수업에서 짚을 것
+//
+// 1) memo 를 비우고 저장하면 어떻게 되나
+//    입력칸을 비우면 빈 글자("")가 들어간다. is string 과 size() <= 100 을
+//    모두 만족하므로 저장된다. 아예 필드를 빼고 보내면 is string 에서 막힌다.
+//    학생이 "메모 없이 저장하고 싶다" 고 하면 이렇게 고친다.
+//
+//      && (!('memo' in request.resource.data)
+//          || (request.resource.data.memo is string
+//              && request.resource.data.memo.size() <= 100))
+//
+//    다만 오늘은 여기까지 가지 않아도 된다. app.js 가 늘 memo 를 넣으므로
+//    위 규칙으로 충분하다. 규칙이 자랄 수 있다는 것만 보여 준다.
+//
+// 2) createdAt 은 왜 규칙에서 검사하지 않나
+//    검사하려면 request.time 과 비교해야 하는데 오늘 수준을 넘는다.
+//    대신 orderBy("createdAt") 에 걸리지 않으면 목록에서 빠진다는 점을 짚는다.
+//    규칙이 아니라 조회 쪽에서 드러나는 문제다.
+//
+// 3) 이 규칙으로도 막지 못하는 것
+//    같은 사람이 수백 번 저장하는 것은 막지 못한다. 그것을 막으려면
+//    로그인(Authentication)이 필요하다. 오늘은 거기까지 가지 않고,
+//    "익명 입력을 받는 서비스의 한계" 로 짚고 넘어간다.
+// ---------------------------------------------------------------
