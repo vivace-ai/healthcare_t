@@ -1,0 +1,8 @@
+# requirements.txt - Streamlit Community Cloud 가 깔 것
+#
+# streamlit 은 버전을 박아 두는 편이 좋다. 새 버전에서 함수 이름이 바뀌면
+# 손대지 않은 앱이 어느 날 깨진다. 내 컴퓨터에서
+#   pip show streamlit
+# 으로 버전을 보고 streamlit==(그 버전) 으로 적는다.
+streamlit
+pandas
