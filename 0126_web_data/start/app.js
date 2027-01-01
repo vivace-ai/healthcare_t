@@ -12,6 +12,10 @@
    주소창이 file:// 로 시작하면 잘못 연 것이다.
 
    막히면 F12 를 눌러 Console 탭을 본다. 빨간 글씨가 거의 다 알려 준다.
+
+   아래 TODO 자리에는 0 이나 빈 값을 넣어 두었다. 자바스크립트는 문법이 어긋난 곳이
+   한 군데라도 있으면 그 파일 전체가 실행되지 않기 때문이다. 노트북처럼 셀 단위로
+   돌지 않는다. 그래서 아직 안 채운 칸이 있어도 나머지는 일단 돌아가게 해 두었다.
    =========================================================== */
 
 
@@ -31,11 +35,13 @@ bmiButton.addEventListener("click", function () {
   //     Number() 로 바꾸지 않으면 더하기가 글자 이어 붙이기가 되어 버린다.
   //     판다스에서 astype(int) 하던 것과 같은 일이다.
   const heightCm = Number(document.querySelector("#height").value);
-  const weightKg = /* 여기에 몸무게를 같은 방법으로 읽는다 */ ;
+  // TODO (1) 몸무게를 위와 같은 방법으로 읽는다. 지금은 0 이라 결과가 0 으로 나온다
+  const weightKg = 0;
 
   // (4) 계산한다. 키는 cm 로 들어오니 m 로 바꾼 뒤 제곱한다.
   const meter = heightCm / 100;
-  const bmi = /* 여기에 몸무게 나누기 (미터 곱하기 미터) */ ;
+  // TODO (2) 몸무게 나누기 (미터 곱하기 미터)
+  const bmi = 0;
 
   // (5) 결과 자리에 쓴다. toFixed(1) 은 소수점 한 자리까지 남긴다.
   document.querySelector("#bmi-result").textContent = bmi.toFixed(1);
@@ -48,7 +54,7 @@ bmiButton.addEventListener("click", function () {
   if (bmi < 18.5) {
     judge = "저체중";
   }
-  /* 여기에 나머지 세 갈래를 만든다 */
+  // TODO (3) 나머지 세 갈래를 만든다 (else if / else)
 
   document.querySelector("#bmi-judge").textContent = "(" + judge + ")";
 });
@@ -88,7 +94,8 @@ fetch("data/checkup.json")
 
       // 그 안에 칸 두 개를 넣는다.
       // 여기에 시도 이름과 수검률을 td 로 넣는다.
-      tr.innerHTML = /* 여기를 채운다 */ ;
+      // TODO (4) 시도 이름과 수검률을 td 로 넣는다
+      tr.innerHTML = "";
 
       // 만든 행을 표에 붙인다
       tbody.appendChild(tr);
@@ -105,8 +112,8 @@ fetch("data/checkup.json")
         labels: data.지역.map(function (r) { return r.시도; }),
         datasets: [{
           label: "수검률(%)",
-          // 여기에 수검률 목록을 같은 방법으로 만든다
-          data: /* 여기를 채운다 */
+          // TODO (5) 수검률 목록을 위와 같은 방법으로 만든다
+          data: []
         }]
       },
       options: {

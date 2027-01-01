@@ -78,8 +78,10 @@
   </footer>
 
 
-  <!-- 차트 라이브러리를 인터넷에서 바로 가져온다 (CDN) -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- 차트 라이브러리를 인터넷에서 바로 가져온다 (CDN).
+       @4 는 버전을 4 번대로 묶는 것이다. 묶지 않으면 나중에 5 번대가 나왔을 때
+       쓰는 법이 바뀌어 이 코드가 갑자기 안 돌 수 있다 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
 
   <!-- 내가 쓴 코드. body 가 다 그려진 뒤에 실행되도록 맨 아래에 둔다.
        위쪽에 두면 querySelector 가 아직 없는 요소를 찾다가 null 이 된다 -->
