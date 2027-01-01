@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김OO | 헬스케어 데이터 분석</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>여기에 어제 쓴 제목</h1>
+    <p>여기에 어제 쓴 한 줄 소개</p>
+  </header>
+
+
+  <!-- ========== 오늘 1. 체질량지수 계산기 ==========
+       입력칸 두 개와 버튼, 결과를 보여 줄 자리가 이미 만들어져 있다.
+       각 요소에 붙은 id 를 잘 봐 둔다. app.js 에서 이 이름으로 찾는다.
+         #height      키 입력칸
+         #weight      몸무게 입력칸
+         #bmi-button  계산 버튼
+         #bmi-result  결과를 쓸 자리
+         #bmi-judge   판정을 쓸 자리                                    -->
+  <section class="card">
+    <h2>체질량지수 계산기</h2>
+
+    <p>
+      <label>키(cm) <input type="number" id="height" value="170"></label>
+      <label>몸무게(kg) <input type="number" id="weight" value="65"></label>
+      <button id="bmi-button">계산</button>
+    </p>
+
+    <p>
+      체질량지수 <strong id="bmi-result">-</strong>
+      <span id="bmi-judge"></span>
+    </p>
+  </section>
+
+
+  <!-- ========== 오늘 2. 수검률 표 ==========
+       머리 행만 적어 두었다. 내용 행은 app.js 가 자료를 읽어 만들어 넣는다.
+       tbody 에 id 를 붙여 둔 이유가 그것이다. 여기에 행을 붙인다.        -->
+  <section class="card">
+    <h2>2024년 시도별 건강검진 수검률</h2>
+
+    <p id="nation-rate">전국 수검률을 여기에 쓴다</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>시도</th>
+          <th>수검률</th>
+        </tr>
+      </thead>
+      <tbody id="rate-body">
+        <!-- app.js 가 여기에 행을 넣는다 -->
+      </tbody>
+    </table>
+  </section>
+
+
+  <!-- ========== 오늘 3. 차트 ==========
+       canvas 는 그림을 그릴 빈 도화지다. 차트 라이브러리가 여기에 그린다.  -->
+  <section class="card">
+    <h2>시도별 수검률 막대 차트</h2>
+    <canvas id="rate-chart"></canvas>
+  </section>
+
+
+  <footer>
+    <p>2027년 1월</p>
+    <!-- 자료 출처는 작게 남긴다. 남의 자료를 쓸 때의 기본이다 -->
+    <p class="source">
+      자료: 국민건강보험공단 일반건강검진 대상 및 수검인원 현황
+      (<a href="https://www.data.go.kr/data/15072697/fileData.do">공공데이터포털</a>)
+    </p>
+  </footer>
+
+
+  <!-- 차트 라이브러리를 인터넷에서 바로 가져온다 (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- 내가 쓴 코드. body 가 다 그려진 뒤에 실행되도록 맨 아래에 둔다.
+       위쪽에 두면 querySelector 가 아직 없는 요소를 찾다가 null 이 된다 -->
+  <script src="app.js"></script>
+
+</body>
+</html>
