@@ -52,7 +52,7 @@ st.divider()
 only_above = st.checkbox("전국 평균보다 높은 곳만 보기")
 shown = df[df["수검률"] > raw["전국수검률"]] if only_above else df
 
-# 보기 좋게 정렬한다. 1월 22일 판다스에서 쓰던 sort_values 그대로다
+# 보기 좋게 정렬한다. 12월 22일 판다스에서 쓰던 sort_values 그대로다
 shown = shown.sort_values("수검률", ascending=False)
 
 st.subheader(f"{len(shown)}개 시도")

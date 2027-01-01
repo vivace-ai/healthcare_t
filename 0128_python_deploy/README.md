@@ -2,7 +2,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| `guide.md` | 오늘 수업 안내: 배포 전에 고칠 세 가지, Render 배포, 무료 서버의 한계, Streamlit |
+| `guide.md` | 오늘 수업 안내: 배포 전에 고칠 네 가지, Render 배포, 무료 서버의 한계, Streamlit |
 | `practice.md` | 실습지: 배포 전후 비교, 실제 배포, 사라지는 파일 확인, Streamlit 올리기, 확인 문제 |
 | `deploy_api/main.py` | **올릴 API.** 1월 12일 `01_products_db.py`를 배포할 수 있게 고친 것 |
 | `deploy_api/requirements.txt` | 배포 서버가 깔 것 |
@@ -10,6 +10,7 @@
 | `deploy_app/app.py` | **올릴 화면.** 파이썬만으로 만든 수검률 보기 (Streamlit) |
 | `deploy_app/requirements.txt` | 〃 |
 | `deploy_app/data/checkup.json` | 1월 26일에 쓰던 그 자료 |
+| `practice_answers.md` | 강사용 풀이와 진행 메모 |
 
 사흘 동안 브라우저에서 도는 것을 올렸습니다. 오늘은 **파이썬이 도는 것**을 올립니다. 1월 12일 상품 API를 `onrender.com` 주소에 실제로 띄우고, Streamlit 화면을 `streamlit.app` 주소에 올립니다.
 
